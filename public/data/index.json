@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T13:57:24.661Z",
+  "generatedAt": "2026-11-28T13:10:53.260Z",
   "totalNotices": 1550,
   "coverage": {
     "from": "1201-07-01",
@@ -11,7 +11,7 @@
     {
       "key": "current",
       "file": "notices-current.json",
-      "from": "2026-10-28",
+      "from": "2026-10-29",
       "to": null,
       "count": 104,
       "hash": "kruthw"
