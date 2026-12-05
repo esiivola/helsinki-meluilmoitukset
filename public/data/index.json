@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T05:18:54.938Z",
-  "totalNotices": 1555,
+  "generatedAt": "2026-12-05T13:27:13.834Z",
+  "totalNotices": 1556,
   "coverage": {
     "from": "1201-07-01",
     "to": "2030-11-30"
@@ -11,10 +11,10 @@
     {
       "key": "current",
       "file": "notices-current.json",
-      "from": "2026-11-04",
+      "from": "2026-11-05",
       "to": null,
       "count": 100,
-      "hash": "tvd8az"
+      "hash": "15u5a88"
     },
     {
       "key": "2030",
@@ -53,8 +53,8 @@
       "file": "notices-2026.json",
       "from": "2026-01-01",
       "to": "2026-12-31",
-      "count": 248,
-      "hash": "12z3v4p"
+      "count": 249,
+      "hash": "10od0x8"
     },
     {
       "key": "2025",
