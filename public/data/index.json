@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T11:57:59.499Z",
+  "generatedAt": "2026-12-31T12:26:44.876Z",
   "totalNotices": 1572,
   "coverage": {
     "from": "1201-07-01",
@@ -11,10 +11,10 @@
     {
       "key": "current",
       "file": "notices-current.json",
-      "from": "2026-11-30",
+      "from": "2026-12-01",
       "to": null,
-      "count": 114,
-      "hash": "qp5ejw"
+      "count": 105,
+      "hash": "1y25lcu"
     },
     {
       "key": "2030",
